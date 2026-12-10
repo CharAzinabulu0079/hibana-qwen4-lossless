@@ -30,6 +30,8 @@ Measured on a single DGX Spark (GB10) serving [`RadixArk/Qwen4-35B-A3B-NVFP4`](h
 | Multimodal Vision + Tool Use | 4/4 (100%) | **154.4 tok/s** | TTFT ~261 ms |
 | VRAM Footprint (`reserved`) | — | **40.79 GiB** | Leaves **45.7 – 49.7 GiB** `MemAvailable` |
 
+**Drafter & Host Memory Note**: The speeds above were measured on an idle single DGX Spark (leaving ample host page cache for the 1 GiB PLE LRU) using a multi-step distilled MTP draft head (`HIBANA_MTP_WEIGHTS`, not bundled since this repo ships no weights). Out of the box with the checkpoint's stock 1-step MTP head, exact lossless decoding is typically ~20–30% slower (~70–95 tok/s when host page cache is uncontended). Because `--exact` verifies every token strictly, you can drop in your own distilled MTP head (`HIBANA_MTP_WEIGHTS`) or a public Qwen4 DFlash2 drafter (e.g. `RadixArk/Qwen4-35B-A3B-Dflash2` or `dari-ai/Qwen4-35B-A3B-DFlash2-Agent` via `HIBANA_PROPOSER=dflash2`, `HIBANA_DRAFT=<dir>`, `HIBANA_SPEC=7`) for higher speed with zero output change.
+
 ## Quick Start
 
 ```bash
