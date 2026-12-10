@@ -1,0 +1,45 @@
+# The tested GB10 versions; pyproject.toml's [tool.uv] constraint-dependencies repeat them for uv.lock (keep in step).
+-c common.txt
+torch==2.13.0+cu130
+triton==3.7.1
+flashinfer-python==0.6.17
+flashinfer-jit-cache==0.6.17+cu130
+apache-tvm-ffi==0.1.13.post3
+b12x==1.5.0
+charset-normalizer==3.5.1
+cuda-bindings==13.3.1
+cuda-core==1.0.1
+cuda-pathfinder==1.6.0
+cuda-python==13.3.1
+cuda-tile==1.5.0
+cuda-toolkit==13.0.3.0
+einops==0.8.2
+nccl4py==0.5.0
+ninja==1.13.2
+nvidia-cublas==13.6.1.10  # newer than cuda-toolkit 13.0.3 pins (#291): install with --no-deps or an override
+nvidia-cuda-cupti==13.0.85
+nvidia-cuda-nvdisasm==13.3.73
+nvidia-cuda-nvrtc==13.0.88
+nvidia-cuda-runtime==13.0.96
+nvidia-cudnn-cu13==9.20.0.48
+nvidia-cudnn-frontend==1.28.0
+nvidia-cufft==12.0.0.61
+nvidia-cufile==1.15.1.6
+nvidia-curand==10.4.0.35
+nvidia-cusolver==12.0.4.66
+nvidia-cusparse==12.6.3.3
+nvidia-cusparselt-cu13==0.8.1
+nvidia-cutlass-dsl==4.7.1
+nvidia-cutlass-dsl-libs-base==4.7.1
+nvidia-cutlass-dsl-libs-core==4.7.1
+nvidia-cutlass-dsl-libs-cu12==4.7.1
+nvidia-cutlass-dsl-libs-cu13==4.7.1
+nvidia-ml-py==13.610.43
+nvidia-nccl-cu13==2.29.7
+nvidia-nvjitlink==13.3.33
+nvidia-nvshmem-cu13==3.4.5
+nvidia-nvtx==13.0.85
+protobuf==7.36.1
+requests==2.34.2
+tabulate==0.10.0
+urllib3==2.7.0

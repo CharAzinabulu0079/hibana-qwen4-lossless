@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+.venv
+.venv-cpu/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Host-local configuration and evidence never belong in git.
+config/gb10.env
+results/
+*.log
+*.safetensors
+*.npy
+*.pt
+
+# GB10 CI scratch (tools/ci/gb10.sh)
+ci-out/
+
+# Claude Code session state and worktrees
+.claude/
+
+# Local runtime model/wheel caches (host-local, never commit)
+hf/
+modelcache/
+wheels/
